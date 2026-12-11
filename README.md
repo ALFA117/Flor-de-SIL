@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="client/public/logo-320.webp" alt="Logo de Flor de Sil: medallón dorado con flores y el lema Donde florecen las emociones" width="150" />
+<img src="client/public/logo.png" alt="Logo de Flor de Sil: medallón dorado con flores y el lema Donde florecen las emociones" width="150" />
 
 # Flor de Sil
 
@@ -27,7 +27,7 @@
 </div>
 
 > [!NOTE]
-> **Estado (nov 2026):** el sitio está en línea, pero **el catálogo no carga** porque la base de datos no responde. La página lo dice con honestidad ("El catálogo en línea no está disponible por ahora") y ofrece contactar por WhatsApp o reintentar. En las capturas el teléfono de la florería aparece difuminado a propósito.
+> **Estado (dic 2026):** el sitio está en línea, pero **el catálogo no carga** porque la base de datos no responde. La página lo dice con honestidad ("No pudimos cargar el catálogo en este momento.") y ofrece contactar por WhatsApp o reintentar.
 
 ---
 
@@ -39,15 +39,11 @@ Una florería pequeña vende por WhatsApp: cada cliente pregunta qué arreglos h
 
 Un **catálogo web** donde el cliente ve los ramos con foto, flores y precio en pesos, y con un botón abre WhatsApp con el **nombre del ramo ya escrito** ("Hola, me interesa el ramo *…*, ¿está disponible?"). La dueña administra todo desde un **panel privado**: alta de ramos con foto, precio, disponibilidad y promociones.
 
-<div align="center">
-<img src="docs/img/pasos.jpg" alt="Cómo pedir: elige un arreglo, escríbenos por WhatsApp, confirmamos tu pedido" width="100%" />
-</div>
-
 ## ✨ Funciones principales
 
 <table>
 <tr>
-<td width="50%"><img src="docs/img/catalogo.jpg" alt="Sección Nuestros arreglos mostrando el aviso de catálogo fuera de servicio con botones de WhatsApp y Reintentar" /><br/><b>Catálogo con estado honesto:</b> si la base de datos no responde, el sitio no se rompe: avisa, ofrece WhatsApp y permite reintentar. (Así se ve hoy.)</td>
+<td width="50%"><img src="docs/img/catalogo.jpg" alt="Sección Nuestros Arreglos mostrando el aviso No pudimos cargar el catálogo, con botones de WhatsApp y Reintentar" /><br/><b>Catálogo con estado honesto:</b> si la base de datos no responde, el sitio no se rompe: avisa, ofrece WhatsApp y permite reintentar. (Así se ve hoy.)</td>
 <td width="50%"><img src="docs/img/login.jpg" alt="Pantalla de inicio de sesión del panel de administración" /><br/><b>Panel de administración</b> (<code>/admin</code>, con <code>noindex</code>): acceso con usuario y contraseña, sesión con JWT.</td>
 </tr>
 </table>
