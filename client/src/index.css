@@ -173,5 +173,14 @@
     transition-duration: 0.01ms !important;
     scroll-behavior: auto !important;
   }
+  /* Los indicadores de carga siguen girando (más lento) para que se note que algo pasa */
+  .animate-spin {
+    animation-duration: 1.5s !important;
+    animation-iteration-count: infinite !important;
+  }
+  /* El badge de oferta conserva su brillo, pero fijo */
+  .promo-glow {
+    box-shadow: 0 0 12px rgba(196,149,106,0.7);
+  }
 }
 
